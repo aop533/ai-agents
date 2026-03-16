@@ -1,0 +1,15 @@
+# Auto detect text files and perform LF normalization
+* text=auto eol=lf
+
+# Explicitly declare text files
+*.md        text eol=lf
+*.py        text eol=lf
+*.txt       text eol=lf
+*.json      text eol=lf
+*.gitignore text eol=lf
+
+# Binary files
+*.skill     binary
+*.zip       binary
+*.png       binary
+*.jpg       binary
